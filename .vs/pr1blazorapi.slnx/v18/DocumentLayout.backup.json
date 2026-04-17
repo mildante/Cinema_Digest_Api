@@ -1,0 +1,150 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\study\\KTITS\\MDK0101\\pr1blazorapi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A85EC54E-C264-7CDB-ADEB-EE29AB9BBED7}|pr1blazorapi\\pr1blazorapi.csproj|d:\\study\\ktits\\mdk0101\\pr1blazorapi\\pr1blazorapi\\services\\chatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A85EC54E-C264-7CDB-ADEB-EE29AB9BBED7}|pr1blazorapi\\pr1blazorapi.csproj|solutionrelative:pr1blazorapi\\services\\chatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A85EC54E-C264-7CDB-ADEB-EE29AB9BBED7}|pr1blazorapi\\pr1blazorapi.csproj|d:\\study\\ktits\\mdk0101\\pr1blazorapi\\pr1blazorapi\\hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A85EC54E-C264-7CDB-ADEB-EE29AB9BBED7}|pr1blazorapi\\pr1blazorapi.csproj|solutionrelative:pr1blazorapi\\hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A85EC54E-C264-7CDB-ADEB-EE29AB9BBED7}|pr1blazorapi\\pr1blazorapi.csproj|d:\\study\\ktits\\mdk0101\\pr1blazorapi\\pr1blazorapi\\controllers\\chatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A85EC54E-C264-7CDB-ADEB-EE29AB9BBED7}|pr1blazorapi\\pr1blazorapi.csproj|solutionrelative:pr1blazorapi\\controllers\\chatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A85EC54E-C264-7CDB-ADEB-EE29AB9BBED7}|pr1blazorapi\\pr1blazorapi.csproj|d:\\study\\ktits\\mdk0101\\pr1blazorapi\\pr1blazorapi\\interfaces\\ichatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A85EC54E-C264-7CDB-ADEB-EE29AB9BBED7}|pr1blazorapi\\pr1blazorapi.csproj|solutionrelative:pr1blazorapi\\interfaces\\ichatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A85EC54E-C264-7CDB-ADEB-EE29AB9BBED7}|pr1blazorapi\\pr1blazorapi.csproj|d:\\study\\ktits\\mdk0101\\pr1blazorapi\\pr1blazorapi\\data\\contextdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A85EC54E-C264-7CDB-ADEB-EE29AB9BBED7}|pr1blazorapi\\pr1blazorapi.csproj|solutionrelative:pr1blazorapi\\data\\contextdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A85EC54E-C264-7CDB-ADEB-EE29AB9BBED7}|pr1blazorapi\\pr1blazorapi.csproj|d:\\study\\ktits\\mdk0101\\pr1blazorapi\\pr1blazorapi\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A85EC54E-C264-7CDB-ADEB-EE29AB9BBED7}|pr1blazorapi\\pr1blazorapi.csproj|solutionrelative:pr1blazorapi\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A85EC54E-C264-7CDB-ADEB-EE29AB9BBED7}|pr1blazorapi\\pr1blazorapi.csproj|d:\\study\\ktits\\mdk0101\\pr1blazorapi\\pr1blazorapi\\models\\chatinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A85EC54E-C264-7CDB-ADEB-EE29AB9BBED7}|pr1blazorapi\\pr1blazorapi.csproj|solutionrelative:pr1blazorapi\\models\\chatinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A85EC54E-C264-7CDB-ADEB-EE29AB9BBED7}|pr1blazorapi\\pr1blazorapi.csproj|d:\\study\\ktits\\mdk0101\\pr1blazorapi\\pr1blazorapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A85EC54E-C264-7CDB-ADEB-EE29AB9BBED7}|pr1blazorapi\\pr1blazorapi.csproj|solutionrelative:pr1blazorapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IChatService.cs",
+              "DocumentMoniker": "D:\\study\\KTITS\\MDK0101\\pr1blazorapi\\pr1blazorapi\\Interfaces\\IChatService.cs",
+              "RelativeDocumentMoniker": "pr1blazorapi\\Interfaces\\IChatService.cs",
+              "ToolTip": "D:\\study\\KTITS\\MDK0101\\pr1blazorapi\\pr1blazorapi\\Interfaces\\IChatService.cs",
+              "RelativeToolTip": "pr1blazorapi\\Interfaces\\IChatService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T18:12:59.127Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ChatInfo.cs",
+              "DocumentMoniker": "D:\\study\\KTITS\\MDK0101\\pr1blazorapi\\pr1blazorapi\\Models\\ChatInfo.cs",
+              "RelativeDocumentMoniker": "pr1blazorapi\\Models\\ChatInfo.cs",
+              "ToolTip": "D:\\study\\KTITS\\MDK0101\\pr1blazorapi\\pr1blazorapi\\Models\\ChatInfo.cs",
+              "RelativeToolTip": "pr1blazorapi\\Models\\ChatInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T16:39:38.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ChatController.cs",
+              "DocumentMoniker": "D:\\study\\KTITS\\MDK0101\\pr1blazorapi\\pr1blazorapi\\Controllers\\ChatController.cs",
+              "RelativeDocumentMoniker": "pr1blazorapi\\Controllers\\ChatController.cs",
+              "ToolTip": "D:\\study\\KTITS\\MDK0101\\pr1blazorapi\\pr1blazorapi\\Controllers\\ChatController.cs",
+              "RelativeToolTip": "pr1blazorapi\\Controllers\\ChatController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAewCEAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T06:53:21.152Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ChatService.cs",
+              "DocumentMoniker": "D:\\study\\KTITS\\MDK0101\\pr1blazorapi\\pr1blazorapi\\Services\\ChatService.cs",
+              "RelativeDocumentMoniker": "pr1blazorapi\\Services\\ChatService.cs",
+              "ToolTip": "D:\\study\\KTITS\\MDK0101\\pr1blazorapi\\pr1blazorapi\\Services\\ChatService.cs",
+              "RelativeToolTip": "pr1blazorapi\\Services\\ChatService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T08:01:11.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ContextDb.cs",
+              "DocumentMoniker": "D:\\study\\KTITS\\MDK0101\\pr1blazorapi\\pr1blazorapi\\Data\\ContextDb.cs",
+              "RelativeDocumentMoniker": "pr1blazorapi\\Data\\ContextDb.cs",
+              "ToolTip": "D:\\study\\KTITS\\MDK0101\\pr1blazorapi\\pr1blazorapi\\Data\\ContextDb.cs",
+              "RelativeToolTip": "pr1blazorapi\\Data\\ContextDb.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T07:48:14.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Movie.cs",
+              "DocumentMoniker": "D:\\study\\KTITS\\MDK0101\\pr1blazorapi\\pr1blazorapi\\Models\\Movie.cs",
+              "RelativeDocumentMoniker": "pr1blazorapi\\Models\\Movie.cs",
+              "ToolTip": "D:\\study\\KTITS\\MDK0101\\pr1blazorapi\\pr1blazorapi\\Models\\Movie.cs",
+              "RelativeToolTip": "pr1blazorapi\\Models\\Movie.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T07:31:38.266Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\study\\KTITS\\MDK0101\\pr1blazorapi\\pr1blazorapi\\Program.cs",
+              "RelativeDocumentMoniker": "pr1blazorapi\\Program.cs",
+              "ToolTip": "D:\\study\\KTITS\\MDK0101\\pr1blazorapi\\pr1blazorapi\\Program.cs",
+              "RelativeToolTip": "pr1blazorapi\\Program.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAADkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T06:03:42.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ChatHub.cs",
+              "DocumentMoniker": "D:\\study\\KTITS\\MDK0101\\pr1blazorapi\\pr1blazorapi\\Hubs\\ChatHub.cs",
+              "RelativeDocumentMoniker": "pr1blazorapi\\Hubs\\ChatHub.cs",
+              "ToolTip": "D:\\study\\KTITS\\MDK0101\\pr1blazorapi\\pr1blazorapi\\Hubs\\ChatHub.cs",
+              "RelativeToolTip": "pr1blazorapi\\Hubs\\ChatHub.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T05:49:44.125Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

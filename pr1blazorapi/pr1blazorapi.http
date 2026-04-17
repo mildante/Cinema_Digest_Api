@@ -1,0 +1,6 @@
+@pr1blazorapi_HostAddress = http://localhost:5187
+
+GET {{pr1blazorapi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
